@@ -1,0 +1,1 @@
+var axios = require("axios").default; var options = { method: 'GET', url: 'https://phanbade.p.rapidapi.com/', headers: { 'x-rapidapi-host': 'phanbade.p.rapidapi.com', 'x-rapidapi-key': '5c08974151msh9219594db789befp1b1a60jsn714d57e3be66' } }; axios.request(options).then(function (response) { 	console.log(response.data); }).catch(function (error) { 	console.error(error); });
